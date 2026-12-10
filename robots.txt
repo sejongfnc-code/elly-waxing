@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sejongfnc-code.github.io/elly-waxing/sitemap.xml
