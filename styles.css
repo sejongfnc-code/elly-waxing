@@ -184,12 +184,13 @@ h2,.stats b,.pcard h3,.scard h3,.pg h4,.mem h4,.fi b,.icard h3,.pg b,.mem b{font
 .hero-media img.hero-cut{z-index:2;pointer-events:none}
 
 /* hero name: stacked (narrow/tall) — Korean in front on the left gap, English starts right after it and runs behind the woman */
-top:70%;white-space:nowrap;font-family:"닷지체",var(--serif);font-weight:700;font-size:min(13.5vw,100px);line-height:1;letter-spacing:.02em;color:rgba(58,50,44,.38);pointer-events:none}
 .hero-media img.hero-cut{z-index:2}
 .hero-en{position:absolute;z-index:1;left:32.5%;top:70%;white-space:nowrap;font-family:"닷지체",var(--serif);font-weight:700;font-size:min(12vw,100px);line-height:1;letter-spacing:.02em;color:rgba(58,50,44,.38);pointer-events:none}
 .hero-ko{position:absolute;z-index:3;left:2.5%;top:70%;white-space:nowrap;font-family:"닷지체",var(--serif);font-weight:700;font-size:min(9.6vw,72px);line-height:1;letter-spacing:-.02em;color:#fff;text-shadow:0 2px 18px rgba(23,21,26,.35);pointer-events:none}
 @media(min-width:900px) and (min-aspect-ratio:1/1){
  .hero-media{overflow:visible}
- .hero-ko{left:auto;right:calc(100% + 1.2vw);top:19%;font-size:min(5vw,72px);text-align:right}
- .hero-en{left:1.2vw;top:19%;font-size:min(5.6vw,80px);color:rgba(58,50,44,.45)}
+ .hero{overflow:visible}
+ .hero-media{overflow:visible}
+ .hero-ko{left:auto;right:calc(100% + 1.2vw);top:calc(64px + 1vh);font-size:min(5vw,8.5vh,72px);text-align:right}
+ .hero-en{left:1.2vw;top:calc(64px + 1vh);font-size:min(5.6vw,9.5vh,80px);color:rgba(58,50,44,.45)}
 }
