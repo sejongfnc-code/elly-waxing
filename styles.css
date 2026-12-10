@@ -1,3 +1,4 @@
+@font-face{font-family:"닷지체";src:url(fonts/dotgeeche-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"닷지체";src:url(fonts/dotgeeche-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
 :root{--ink:#17151a;--ink2:#2a2630;--cream:#faf6f0;--sand:#f1e8dd;--blush:#ecd9d0;--gold:#b08d57;--gold2:#d4b682;--navy:#1b2240;--mute:#6f6a70;--line:rgba(23,21,26,.12);--serif:"Noto Serif KR","Nanum Myeongjo",serif;--sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -154,4 +155,41 @@ footer b{color:#fff;font-family:var(--serif);font-size:16px;display:block;margin
  .hero .wrap{order:1;align-self:end;width:100%;max-width:640px;margin:0 0 0 auto;padding:0 48px 48px 40px;background:transparent}
  .hero .txt{max-width:540px}
  .hero p.sub{margin-top:18px}.hero .cta{margin-top:26px}.hero .btn{padding:15px 26px}.hero .stats{margin-top:34px;padding-top:20px}
+}
+
+/* font3: all large/display text in 닷지체 (owner: 큰글씨·소제목 닷지체) */
+h2,
+.brand,
+.hero h1,
+.stats b,
+.pcard h3,
+.scard h3,
+.pg h4,
+.mem h4,
+.fi b,
+.icard h3,
+.final .tel,
+footer b,
+.pg b,
+.mem b{font-family:"닷지체",var(--serif)}
+h2,.stats b,.pcard h3,.scard h3,.pg h4,.mem h4,.fi b,.icard h3,.pg b,.mem b{font-weight:700}
+
+/* header logo bigger (owner: 20-30%) */
+.brand{font-size:24px}
+.brand small{font-family:"닷지체",var(--serif);font-size:13px}
+
+/* hero name layer: 엘리왁싱 (front, fully visible) + ELLIE WAXING (behind the woman) */
+.hero-media img.hero-bg,.hero-media img.hero-cut{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:52% 0%}
+.hero-media img.hero-bg{z-index:0}
+.hero-media img.hero-cut{z-index:2;pointer-events:none}
+
+/* hero name: stacked (narrow/tall) — Korean in front on the left gap, English starts right after it and runs behind the woman */
+top:70%;white-space:nowrap;font-family:"닷지체",var(--serif);font-weight:700;font-size:min(13.5vw,100px);line-height:1;letter-spacing:.02em;color:rgba(58,50,44,.38);pointer-events:none}
+.hero-media img.hero-cut{z-index:2}
+.hero-en{position:absolute;z-index:1;left:32.5%;top:70%;white-space:nowrap;font-family:"닷지체",var(--serif);font-weight:700;font-size:min(12vw,100px);line-height:1;letter-spacing:.02em;color:rgba(58,50,44,.38);pointer-events:none}
+.hero-ko{position:absolute;z-index:3;left:2.5%;top:70%;white-space:nowrap;font-family:"닷지체",var(--serif);font-weight:700;font-size:min(9.6vw,72px);line-height:1;letter-spacing:-.02em;color:#fff;text-shadow:0 2px 18px rgba(23,21,26,.35);pointer-events:none}
+@media(min-width:900px) and (min-aspect-ratio:1/1){
+ .hero-media{overflow:visible}
+ .hero-ko{left:auto;right:calc(100% + 1.2vw);top:19%;font-size:min(5vw,72px);text-align:right}
+ .hero-en{left:1.2vw;top:19%;font-size:min(5.6vw,80px);color:rgba(58,50,44,.45)}
 }
