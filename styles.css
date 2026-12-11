@@ -159,3 +159,6 @@ footer b{color:#fff;font-family:var(--serif);font-size:16px;display:block;margin
  .ownerphoto img{max-width:820px}
  .herotext{padding:80px 0 100px}
 }
+
+/* 261211 owner2: 상호만 있는 첫 화면 칸 제거, 사진은 고정 메뉴 줄(60px) 바로 아래부터 */
+.ownerphoto{padding-top:60px}
