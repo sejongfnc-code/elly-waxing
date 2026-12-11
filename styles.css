@@ -179,3 +179,6 @@ footer b{color:#fff;font-family:var(--serif);font-size:16px;display:block;margin
 /* 261211 owner5: 머리 위 ELLIE WAXING 조금 더 밝게, 사람 뒤 모토는 그보다 아주 살짝 어둡게 */
 .ownerphoto .op-top{color:#fffaf0}
 .ownerphoto .op-back.op-motto{color:#f6e8cc}
+
+/* 261211 owner6: 사람 뒤 모토 제거, 사진을 위쪽 기준 1.15배 키워 양옆을 덜어 냄(머리 위치 유지) */
+.ownerphoto .op-stage img.op-bg{transform-origin:50% 0;transform:scale(1.15) translateY(-1.7%)}
